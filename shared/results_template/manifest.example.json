@@ -1,0 +1,32 @@
+{
+  "experiment": "<EXPERIMENTS.md의 실험 이름>",
+  "owner": "<담당>",
+  "created": "<YYYY-MM-DD>",
+  "code": {
+    "repo": "<코드 repo>",
+    "commit": "<실행한 commit의 전체 SHA>",
+    "dirty": false
+  },
+  "settings": {
+    "harness": "<harness>",
+    "model": "<model>",
+    "workflow": "<workflow>",
+    "applied": "<실제로 적용된 설정 파일의 위치 또는 내용>"
+  },
+  "data": {
+    "inputs_version": "<입력 자료의 버전 또는 hash>",
+    "gold_version": "<gold의 버전 또는 hash>"
+  },
+  "runs": [
+    { "id": "<run id>", "path": "<원본 출력 위치>", "status": "<done | failed>" }
+  ],
+  "evaluation": {
+    "commit": "<평가 코드 commit의 전체 SHA>",
+    "tag": "<있으면 tag>",
+    "options": "<평가 옵션>"
+  },
+  "source": {
+    "rescored_from": "<재채점이면 원본 실험 이름>",
+    "keeper": "<원본 출력을 지키는 사람>"
+  }
+}

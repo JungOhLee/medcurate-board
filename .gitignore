@@ -1,0 +1,23 @@
+# 데이터와 출력은 이 repo에 두지 않습니다. push 전 검사(tools/hooks/pre-push)도 같은 것을 막습니다.
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.jsonl
+*.pkl
+*.npy
+*.npz
+*.zip
+*.gz
+*.log
+runs/
+results/
+restricted/
+outputs/
+
+# 개인 메모와 편집기 파일
+CLAUDE.local.md
+local/
+.DS_Store
+__pycache__/
