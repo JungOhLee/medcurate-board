@@ -2,6 +2,7 @@
 
 > **가벼운 협업 구조의 시험판입니다** (2026-12-14 시작, 2주 써 보고 고칩니다).
 > "초안"이라고 적힌 내용은 담당자 확인 전입니다. 이 repo가 public인 동안에는 실험 결과를 적지 않습니다.
+> 비교용으로 더 단순한 시험판도 있습니다: [medcurate-minimal](https://github.com/JungOhLee/medcurate-minimal) (전체 설명, 사람별 페이지, 컴포넌트 폴더 세 개만).
 
 코딩 에이전트(Claude Code, Codex, OpenCode)가 로컬 LLM으로 병원 원자료 표에서 연구용 데이터셋을 만듭니다. 그 결과를 임상의가 만든 gold cohort와 비교해, 에이전트가 어디서 어떻게 실패하는지 분석합니다.
 
